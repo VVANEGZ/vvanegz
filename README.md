@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/CodeWhiteWeb/CodeWhiteWeb"><img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&lines=Hi+%2C+welcome+to+my+Github+page;I+am+University+Student;I+am+a+Software+engineering+student;Enthusiastic;CoderGirl+%3C3"></a>
 </p>
-<img align="right" width=300px alt="Unicorn" src="https://github.com/user-attachments/assets/b9980e77-cfaa-458d-a507-2cea4eb0702b" />
+<img align="right" width=300px alt="Unicorn" src="https://github.com/user-attachments/assets/b9980e77-cfaa-458d-a507-2cea4eb0702b"
 " />
 
 > <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Talking about Personal Stuffs:***
